@@ -1,0 +1,133 @@
+.config {
+  padding: 6rem 2rem;
+}
+
+.config-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.config-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 0.75rem;
+}
+
+.config-subtitle {
+  font-size: 1.125rem;
+  color: var(--text-secondary);
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.config-example {
+  background: #1a1a2e;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 3rem;
+}
+
+.config-file-header {
+  background: #16162a;
+  padding: 0.75rem 1rem;
+}
+
+.config-file-name {
+  color: #888;
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: 0.875rem;
+}
+
+.config-code {
+  padding: 1.5rem;
+  margin: 0;
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #e5e5e5;
+  overflow-x: auto;
+}
+
+.config-table {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.config-table-header {
+  display: grid;
+  grid-template-columns: 1fr 0.75fr 0.75fr 2fr;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  background: var(--bg-secondary);
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.config-row {
+  display: grid;
+  grid-template-columns: 1fr 0.75fr 0.75fr 2fr;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  border-top: 1px solid var(--border);
+  align-items: center;
+}
+
+.config-option-name {
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: 0.875rem;
+  color: var(--accent);
+}
+
+.config-option-type {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.config-option-default {
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.config-option-desc {
+  font-size: 0.9rem;
+  color: var(--text-primary);
+}
+
+@media (max-width: 768px) {
+  .config-title {
+    font-size: 2rem;
+  }
+
+  .config-table-header,
+  .config-row {
+    grid-template-columns: 1fr;
+    text-align: left;
+  }
+
+  .config-table-header {
+    display: none;
+  }
+
+  .config-row {
+    padding: 1.5rem;
+  }
+
+  .config-option-name {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .config-option-type::before {
+    content: 'Type: ';
+    color: var(--text-secondary);
+  }
+
+  .config-option-default::before {
+    content: 'Default: ';
+    color: var(--text-secondary);
+  }
+}

@@ -1,0 +1,100 @@
+.demo {
+  padding: 6rem 2rem;
+  background: var(--bg-secondary);
+}
+
+.demo-container {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.demo-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.demo-subtitle {
+  font-size: 1.125rem;
+  color: var(--text-secondary);
+  margin-bottom: 3rem;
+}
+
+.demo-terminal {
+  background: #1a1a2e;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: left;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.demo-terminal-header {
+  background: #16162a;
+  padding: 0.75rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.demo-terminal-dots {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.dot.red { background: #ff5f56; }
+.dot.yellow { background: #ffbd2e; }
+.dot.green { background: #27ca40; }
+
+.demo-terminal-title {
+  color: #888;
+  font-size: 0.875rem;
+}
+
+.demo-terminal-content {
+  padding: 1.5rem;
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+.demo-line {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 0.25rem;
+}
+
+.demo-prompt {
+  color: #27ca40;
+}
+
+.demo-command {
+  color: #fff;
+}
+
+.demo-output {
+  color: #888;
+  padding-left: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.demo-output.success {
+  color: #27ca40;
+}
+
+@media (max-width: 768px) {
+  .demo-title {
+    font-size: 2rem;
+  }
+
+  .demo-terminal-content {
+    font-size: 0.8rem;
+    padding: 1rem;
+  }
+}
